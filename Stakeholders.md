@@ -1,7 +1,7 @@
 [[images/Logo.svg]]
 
 # Stakeholders
-
+**
 1. Product owner
     1.1 Developer of the project
     1.2 Maintainer of the project
