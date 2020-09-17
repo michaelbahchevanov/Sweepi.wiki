@@ -1,3 +1,3 @@
 [[images/Logo.svg]]  
 
-[[images/SWOT-sweepi.pdf]]
+[[images/SWOT-sweepi-1.png]]
