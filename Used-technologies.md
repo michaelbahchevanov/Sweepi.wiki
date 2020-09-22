@@ -11,3 +11,6 @@ The project will be a display of designing and implementing a loosely coupled ar
 * .NET Core  
 * ASP .NET Core  
 * Entity Framework Core  
+# Data storage  
+## Introduction  
+Based on the needs of the microservice different data storages will be used:  
