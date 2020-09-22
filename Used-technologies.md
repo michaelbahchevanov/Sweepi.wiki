@@ -14,3 +14,5 @@ The project will be a display of designing and implementing a loosely coupled ar
 # Data storage  
 ## Introduction  
 Based on the needs of the microservice different data storages will be used:  
+* Relational Database - MySQL  
+* NoSQL - MongoDB  
