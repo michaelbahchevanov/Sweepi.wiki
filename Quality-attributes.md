@@ -1,4 +1,4 @@
-[[images/Logo.svg]]  
+[[images/Logo-smaller.svg]]  
 
 # Quality attributes  
 | Category | Description |
