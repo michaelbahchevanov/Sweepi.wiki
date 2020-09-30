@@ -1,4 +1,4 @@
-[[images/Logo.svg]]
+[[images/Logo-smaller.svg]]
 # Front end
 ## Introduction  
 Angular, React and Vue are well-suited for this project as they ultimately have the same task. For a small project such as this one I believe that Angular would be an overkill so I have excluded it as a part of my choices. Final decision:  
