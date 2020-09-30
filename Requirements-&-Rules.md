@@ -1,4 +1,4 @@
-[[images/Logo.svg]]  
+[[images/Logo-smaller.svg]]  
 # Introduction  
 Sweepi is a web application that will allow users to add/update/rate/sweep(delete)/view inventory items of their choice resulting in a more managed and well-tracked inventory space.  
 
