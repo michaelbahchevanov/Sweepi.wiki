@@ -6,4 +6,4 @@ The mockups are still a subject to change and will probably change during the co
 [[images/Landing.png]]  
 
 # Main Page  
-[[images/Main-account.png]]
+[[images/Main-final.png]]
