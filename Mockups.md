@@ -6,4 +6,10 @@ Due to the fact that the application is more of a viewing experience, accompanie
 [[images/Landing.png]]  
 
 # Main Page  
-[[images/Main-final.png]]
+[[images/Main-final.png]]  
+
+# Login Page  
+[[images/Login-page.png]]  
+
+# Register Page  
+[[images/Register-page.png]]
